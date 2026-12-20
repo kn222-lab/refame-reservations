@@ -32,7 +32,7 @@ public class ReservationService {
         YearMonth currentMonth = YearMonth.from(today);
         List<YearMonth> targetMonths = Arrays.asList(currentMonth, currentMonth.plusMonths(1));
 
-        List<Integer> targetWeeks = "逗子".equals(locationName) ? Arrays.asList(1, 3) : Arrays.asList(2, 4);
+        List<Integer> targetWeeks = "逗子".equals(locationName) ? Arrays.asList(3) : Arrays.asList(2, 4);
 
         for (YearMonth ym : targetMonths) {
             int lengthOfMonth = ym.lengthOfMonth();
